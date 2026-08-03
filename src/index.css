@@ -1,13 +1,42 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+:root{
+  --box-shadow: rgba(0,0,0,0.05), 0px 6px 24px 0px, rgba(0,0,0,0.08) 0px 6px 24px 0px;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins' sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+
+/* Themes */
+.light{
+  background-color: white;
+  transition: all 500ms;
+}
+
+.medium{
+  background-color: #EFEFEF;
+  transition: all 500ms;
+}
+
+.dark{
+  background-color: #15202B;
+}
+
+.gOne{
+  background: linear-gradient(90deg,hsla(191, 75%, 90% 1) 0%, );
+  transition: all 500ms;
+}
+
+.gTwo{
+  background: linear-gradient(253deg, #FFFFFF 0%, #000F25 100%);
+  background-blend-mode: soft-light, screen, darken,normal;
+}
+
+.gThree{
+  background: linear-gradient(125deg, #FFFFFF 0%, #000000 100%);
+  background-blend-mode: overlay, overlay, normal;
 }

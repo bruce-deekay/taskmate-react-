@@ -1,23 +1,24 @@
-import logo from './logo.svg';
+
+import { Header } from './components/Header';
+import { ShowTask } from './components/ShowTask';
+import { AddTask } from './components/AddTask';
+import { useState } from 'react';
+
 import './App.css';
 
 function App() {
+  const[tasklist, setTasklist] = useState([]) //Empty array;
+  // created tasklist and setTasklist
+  const[task, setTask]=useState({}) //Empty object;
+// created task state to help in editing a task
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header/>
+      <AddTask tasklist={tasklist} setTasklist={setTasklist} task={task} setTask={setTask}/>
+      {/* Assiged tasklist and setTasklist */}
+      <ShowTask tasklist={tasklist} setTasklist={setTasklist} task={task} setTask={setTask}/>
+      {/* AddTask and ShowTask are children with information */}
     </div>
   );
 }
