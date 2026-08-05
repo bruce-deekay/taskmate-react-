@@ -7,10 +7,10 @@ import { useState } from 'react';
 import './App.css';
 
 function App() {
-  const[tasklist, setTasklist] = useState([]) //Empty array;
+  const[tasklist, setTasklist] = useState([]); //Empty array
   // created tasklist and setTasklist
-  const[task, setTask]=useState({}) //Empty object;
-// created task state to help in editing a task
+  const[task, setTask]=useState({}); //Empty object
+// created task state to help in editing a task in the input box. We will store the task we want to edit in this state and then we will use it to update the tasklist
 
   return (
     <div className="App">
