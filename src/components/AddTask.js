@@ -35,7 +35,8 @@ export const AddTask = ({tasklist, setTasklist, task, setTask}) => {
             {/* Used value to add the task we are changing in the input box. It is a fixed value tho*/}
             {/* onChange command enables real-time updates to the task name */}
             {/* Added or empty string to prevent the input from showing undefined. So if task.name is undefined, the default value will be an empty string */}
-            <button type="submit">Add</button>
+            <button type="submit">{task.id? "Update" : "Add"}</button>
+            {/* Used task.id to display different button text based on whether we are updating or adding a task */}
         </form>
     </section>
   )
