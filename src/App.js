@@ -2,15 +2,20 @@
 import { Header } from './components/Header';
 import { ShowTask } from './components/ShowTask';
 import { AddTask } from './components/AddTask';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 import './App.css';
 
 function App() {
-  const[tasklist, setTasklist] = useState([]); //Empty array
+  const[tasklist, setTasklist] = useState(JSON.parse(localStorage.getItem('tasklist')) || []); //If we have a tasklist in local storage, we will use it, else we will use an empty array
   // created tasklist and setTasklist
   const[task, setTask]=useState({}); //Empty object
 // created task state to help in editing a task in the input box. We will store the task we want to edit in this state and then we will use it to update the tasklist
+
+useEffect(()=>{
+  localStorage.setItem('tasklist', JSON.stringify(tasklist));
+  // Whenever we add a task, we will update the local storage with the new tasklist
+}, [tasklist]);
 
   return (
     <div className="App">
