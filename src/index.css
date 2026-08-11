@@ -27,7 +27,7 @@
 }
 
 .gOne{
-  background: linear-gradient(90deg,hsla(191, 75%, 90% 1) 0%, );
+  background: linear-gradient(0deg, #FFFFFF 0%, #000F25 100%);
   transition: all 500ms;
 }
 
